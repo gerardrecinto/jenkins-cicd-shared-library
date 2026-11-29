@@ -176,14 +176,6 @@ pre.term{margin:0;background:var(--code);color:var(--code-fg);padding:14px 16px;
   <p class="note">The README still uses the repo's old name, <code>groovylibrary</code>, in its URL. GitHub redirects it, but use the current name. Run the specs with <code>gradle test</code>.</p>
 </div></section>
 
-<section><div class="wrap">
-  <div class="limits"><strong>What this does not do</strong><ul>
-    <li>The page cannot run a Jenkins build. It generates a Jenkinsfile from the real step parameters.</li>
-    <li>The surrounding stages and the post blocks come from the README's example pipeline, not from the library itself.</li>
-    <li><code>llmAnalyzeFailure</code> calls the OpenAI chat completions API, needs a secret-text credential and <code>curl</code> on the agent, and its output is a guess to verify.</li>
-    <li>The repo has no Gradle wrapper checked in, so running the specs needs a local Gradle.</li>
-  </ul></div>
-</div></section>
 
 
 <footer><div class="wrap">
